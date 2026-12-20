@@ -1,3 +1,10 @@
+## v1.0.6
+
+- Bump to Geode v6.1.0
+- Made "Skip Backup" and "Skip Load Data" settings default to true
+- Updated Mod Logo
+- Updated Read me
+
 ## v1.0.5
 
 - Bump to Geode v6

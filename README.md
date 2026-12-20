@@ -16,10 +16,13 @@ To use this mod, go to the <co>Account Settings</c> and under <cg>'More'</c>, yo
 
 <cr>By using this mod, you acknowledge that your **GJP2 (encrypted password)** will be used in this mod and is stored locally and used to log in when switching accounts. If you do not wish to store this password anywhere, **Do not use this mod**.</c>
 
+<cr>There's a likely risk that the account sync may fail when switching accounts. Highly recommend to enable the "Skip Backup" and "Skip Load Data" settings in the mod settings and save/load your cloud data manually.</c>
+
 ---
 
 ### Credits
 
 - <cg>**Mod Suggested**</c> by [ATXM](user:10092120)
+- <cg>**Mod Logo Design:**</c> by [Darkore](user:3595559)
 
-![King Clawthorne](arcticwoof.rated_layouts/king.png)
+![King Clawthorne](arcticwoof.currency-reward-api/king.png)

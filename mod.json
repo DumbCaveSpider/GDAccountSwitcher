@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0-beta.1",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -8,7 +8,7 @@
 	},
 	"id": "arcticwoof.account_switcher",
 	"name": "Account Switcher",
-	"version": "v1.0.5",
+	"version": "v1.0.6",
 	"developer": "ArcticWoof",
 	"description": "Switch between your GD accounts",
 	"links": {
@@ -26,13 +26,13 @@
 			"type": "bool",
 			"name": "Skip Backup",
 			"description": "Don't back up your current account to the cloud before switching. <cr>Any unsaved progress on this device will be lost!</c>",
-			"default": false
+			"default": true
 		},
 		"skip-load-data": {
 			"type": "bool",
 			"name": "Skip Load Data",
 			"description": "Don't load the selected account's cloud data after switching. You can still load it manually from the account menu.",
-			"default": false
+			"default": true
 		}
 	}
 }
